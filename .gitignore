@@ -1,0 +1,21 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Local caches and generated output
+.cache/
+coverage/
+dist/
+build/
+node_modules/
+.venv/
+__pycache__/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*.log
