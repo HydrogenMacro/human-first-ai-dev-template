@@ -22,4 +22,4 @@ Create a note only when it preserves durable understanding or experience worth r
 
 Use active recall, not trivia. Useful questions ask the learner to explain, predict, debug, compare, or apply. Keep volatile API syntax and version-specific facts separate from timeless concepts.
 
-Project-specific lessons belong in `docs/learning/`. General concepts belong in `~/engineering-knowledge/`. Never copy secrets or proprietary implementation details into the global repository.
+Project-specific lessons belong in `docs/learning/`. General concepts belong in `~/.config/engineering-knowledge/`. Never copy secrets or proprietary implementation details into the global repository.

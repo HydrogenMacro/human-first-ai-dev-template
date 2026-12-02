@@ -8,12 +8,12 @@
     { "action": "edit", "resource": "*", "effect": "ask" },
     { "action": "shell", "resource": "*", "effect": "ask" },
     { "action": "external_directory", "resource": "*", "effect": "ask" },
-    { "action": "external_directory", "resource": "~/engineering-knowledge/*", "effect": "allow" }
+    { "action": "external_directory", "resource": "~/.config/engineering-knowledge/*", "effect": "allow" }
   ],
   // Optional cross-project knowledge repository. Update this path if customized.
   "references": {
     "engineering-knowledge": {
-      "path": "~/engineering-knowledge",
+      "path": "~/.config/engineering-knowledge",
       "description": "Personal cross-project engineering notes. Query only relevant notes; project ADRs and project architecture remain in the current repository."
     }
   }

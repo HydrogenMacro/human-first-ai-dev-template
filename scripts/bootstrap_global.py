@@ -59,8 +59,8 @@ def update_managed_block(path: Path, block: str, dry_run: bool) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--knowledge-dir", type=Path, default=Path.home() / "engineering-knowledge",
-                        help="Global knowledge directory (default: ~/engineering-knowledge)")
+    parser.add_argument("--knowledge-dir", type=Path, default=Path.home() / ".config" / "engineering-knowledge",
+                        help="Global knowledge directory (default: ~/.config/engineering-knowledge)")
     parser.add_argument("--opencode-config-dir", type=Path, default=Path.home() / ".config" / "opencode",
                         help="OpenCode user config directory (default: ~/.config/opencode)")
     parser.add_argument("--dry-run", action="store_true", help="Show actions without changing files")

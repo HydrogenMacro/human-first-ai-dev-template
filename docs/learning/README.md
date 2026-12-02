@@ -2,7 +2,7 @@
 
 Use this folder only for discoveries tightly coupled to this project that are useful to preserve (for example, a surprising integration behavior, a debugging lesson, or a project-specific invariant).
 
-General concepts belong in `~/engineering-knowledge/`. Avoid duplicate notes. When a project note depends on a global concept, link to it rather than copying it.
+General concepts belong in `~/.config/engineering-knowledge/`. Avoid duplicate notes. When a project note depends on a global concept, link to it rather than copying it.
 
 Suggested structure:
 

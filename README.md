@@ -3,7 +3,7 @@
 A copyable starter for personal projects using **VS Code + OpenCode + OpenCode Go**. It is designed around human ownership of meaningful code and decisions, with AI used for research, explanation, planning, adversarial review, and bounded mechanical work.
 
 **Template version:** 0.1.0  
-**Default global knowledge path:** `~/engineering-knowledge`  
+**Default global knowledge path:** `~/.config/engineering-knowledge`  
 **OpenCode configuration:** `opencode.jsonc` plus `.opencode/`
 
 ## Design principles
@@ -40,7 +40,7 @@ A copyable starter for personal projects using **VS Code + OpenCode + OpenCode G
    python scripts/bootstrap_global.py
    ```
 
-   By default this creates `~/engineering-knowledge` and adds a managed section to `~/.config/opencode/AGENTS.md`. Existing knowledge files are never overwritten. Existing global OpenCode instructions are preserved; the script backs up the file before updating its managed block.
+   By default this creates `~/.config/engineering-knowledge` and adds a managed section to `~/.config/opencode/AGENTS.md`. Existing knowledge files are never overwritten. Existing global OpenCode instructions are preserved; the script backs up the file before updating its managed block.
 
    Use a custom path when needed:
 
@@ -57,7 +57,7 @@ A copyable starter for personal projects using **VS Code + OpenCode + OpenCode G
 
    If authentication is required, open OpenCode and use `/mcps` to complete it. Context7 is optional; use official documentation directly when that is the better source.
 
-7. Start a fresh OpenCode session in the project. The project-level `opencode.jsonc` points to `~/engineering-knowledge` as a named reference. If you use a custom global path, update that one path in `opencode.jsonc`. The reference makes the folder available as supporting context; it is not a semantic search index or automatic ingestion of every note. The commands instruct the agent to search only relevant files.
+7. Start a fresh OpenCode session in the project. The project-level `opencode.jsonc` points to `~/.config/engineering-knowledge` as a named reference. If you use a custom global path, update that one path in `opencode.jsonc`. The reference makes the folder available as supporting context; it is not a semantic search index or automatic ingestion of every note. The commands instruct the agent to search only relevant files.
 
 ## Compatibility note
 
@@ -133,7 +133,7 @@ Use for security boundaries, data models, persistence, concurrency, public inter
 | `docs/decisions/` | Decisions specific to this project, including rationale and supersession |
 | `docs/architecture/` | What this project actually does today |
 | `docs/learning/` | Project-specific discoveries that do not generalize cleanly |
-| `~/engineering-knowledge/` | Reusable language, systems, security, architecture, debugging, and engineering concepts |
+| `~/.config/engineering-knowledge/` | Reusable language, systems, security, architecture, debugging, and engineering concepts |
 
 Do not copy project ADRs into the global knowledge base. A project can link to a global concept note when useful. Global notes should not be treated as authoritative project architecture.
 

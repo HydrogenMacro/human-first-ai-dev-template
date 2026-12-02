@@ -19,6 +19,6 @@ Treat this project template as a versioned starter kit. A copied project does no
 - Repeatable interaction: `.opencode/commands/`.
 - Reusable procedure: `.opencode/skills/`.
 - Project fact: relevant project documentation.
-- Cross-project concept: `~/engineering-knowledge/`.
+- Cross-project concept: `~/.config/engineering-knowledge/`.
 
 Avoid creating a custom VS Code extension, database, or agent framework until a repeated, specific limitation of the existing OpenCode/VS Code workflow justifies it.

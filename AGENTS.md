@@ -39,6 +39,6 @@ Update `docs/architecture/overview.md` and `docs/quality/testing.md` as the proj
 
 - Project ADRs remain in `docs/decisions/`.
 - Project architecture remains in `docs/architecture/`.
-- Generalizable concepts belong in `~/engineering-knowledge/`.
+- Generalizable concepts belong in `~/.config/engineering-knowledge/`.
 - Read only relevant global notes; do not ingest the entire global repository by default.
 - Create or modify global knowledge only when the user asks to capture or update it.

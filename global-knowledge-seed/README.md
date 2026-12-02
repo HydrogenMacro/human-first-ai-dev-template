@@ -1,6 +1,6 @@
 # Personal Engineering Knowledge
 
-This is the seed for the shared knowledge repository installed at `~/engineering-knowledge`.
+This is the seed for the shared knowledge repository installed at `~/.config/engineering-knowledge`.
 
 Keep it independent from project repositories. It should store reusable mental models and engineering lessons, not project secrets or duplicated ADRs.
 
